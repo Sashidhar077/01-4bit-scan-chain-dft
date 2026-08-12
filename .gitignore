@@ -1,0 +1,26 @@
+# Icarus Verilog compiled simulation files
+sim/*.vvp
+sim/*.out
+
+# GTKWave temporary files
+*.log
+*.sav
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Keep source files and waveforms
+!rtl/
+!tb/
+!waveforms/
+!waveforms/*.vcd
+!waveforms/*.gtkw
